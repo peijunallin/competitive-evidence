@@ -1,0 +1,79 @@
+{
+  "description": "Frozen main-experiment SFT files. Paths are relative to the data bundle root.",
+  "expected_rows_per_arm": 5276,
+  "expected_bucket_counts": {
+    "b16384": 2625,
+    "b32768": 2651
+  },
+  "views": {
+    "data": {
+      "max_sequence_length": 34304,
+      "environments": {
+        "irrelevant": {
+          "file": "data/ds_t1.jsonl",
+          "sha256": "00271e9e9889133ee6c6d77d508c296a12724e801ddd9c5daf71e1fca65bd32c",
+          "bytes": 504548806,
+          "rows": 5276
+        },
+        "related": {
+          "file": "data/ds_t2.jsonl",
+          "sha256": "8b56c72054e17ae9c1cb1e1a8b480903465990e4496b4fb279d169bf6da6814f",
+          "bytes": 505600808,
+          "rows": 5276
+        },
+        "competitive": {
+          "file": "data/ds_t3.jsonl",
+          "sha256": "7d4da35661286ef8c00aacf28d54c4a395a7a5385a231f5201ddbb2a9c95b0ae",
+          "bytes": 513931711,
+          "rows": 5276
+        }
+      }
+    },
+    "data_qwen3think": {
+      "max_sequence_length": 34304,
+      "environments": {
+        "irrelevant": {
+          "file": "data_qwen3think/ds_t1.jsonl",
+          "sha256": "d35ce5452ee8f1f9a7228e717c29a93235d50b4431a0b51110107facf8f77b88",
+          "bytes": 504649152,
+          "rows": 5276
+        },
+        "related": {
+          "file": "data_qwen3think/ds_t2.jsonl",
+          "sha256": "9442eeb67a2f88e1babacef904986d4bb81f1311504f098a282f5b7b04e67df6",
+          "bytes": 505701130,
+          "rows": 5276
+        },
+        "competitive": {
+          "file": "data_qwen3think/ds_t3.jsonl",
+          "sha256": "91ba58ccbe9885bd9606d961c3914c2d7ad4b97ed7c34846ed45dbbc6e64630f",
+          "bytes": 514031975,
+          "rows": 5276
+        }
+      }
+    },
+    "data_llama31": {
+      "max_sequence_length": 32256,
+      "environments": {
+        "irrelevant": {
+          "file": "data_llama31/ds_t1.jsonl",
+          "sha256": "cb3f7eb44cacb454ce7554477ebbcc60584b34e767eeab40f7ca002dd5d1cc07",
+          "bytes": 504548580,
+          "rows": 5276
+        },
+        "related": {
+          "file": "data_llama31/ds_t2.jsonl",
+          "sha256": "b5c1055b5d7873c672bd9a97e95e1c17ec65c4ddf6a9666a52258f7b0b83895e",
+          "bytes": 505600624,
+          "rows": 5276
+        },
+        "competitive": {
+          "file": "data_llama31/ds_t3.jsonl",
+          "sha256": "4e766782eaa7e0473987f6592c7d1daa3f821ea78ce593658a5395fb46a3b07a",
+          "bytes": 513931627,
+          "rows": 5276
+        }
+      }
+    }
+  }
+}
